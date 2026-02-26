@@ -1,0 +1,296 @@
+.booth-page {
+  padding-top: 72px;
+}
+
+.booth-header {
+  background: var(--surface);
+  padding: 40px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.booth-header .container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.booth-header-content {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.booth-logo-lg {
+  width: 80px;
+  height: 80px;
+  background: var(--card);
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.booth-logo-lg img {
+  width: 56px;
+  height: 56px;
+}
+
+.booth-header-info {
+  flex: 1;
+}
+
+.booth-header-info h1 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.booth-meta {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.booth-meta .meta-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.booth-meta .meta-item svg {
+  color: var(--secondary);
+}
+
+.booth-chat-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  background: rgba(0, 212, 170, 0.1);
+  border: 1px solid rgba(0, 212, 170, 0.3);
+  border-radius: var(--radius);
+  color: var(--secondary);
+  font-weight: 500;
+}
+
+/* Content */
+.booth-content {
+  padding: 40px 0 80px;
+}
+
+.booth-grid {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 32px;
+}
+
+.booth-main .tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Positions */
+.positions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.position-card {
+  background: var(--card);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  transition: all 0.3s ease;
+}
+
+.position-card:hover {
+  box-shadow: var(--shadow);
+}
+
+.position-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.position-header h3 {
+  font-size: 18px;
+}
+
+.position-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.position-details span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.position-details svg {
+  color: var(--secondary);
+}
+
+/* About */
+.about-section {
+  margin-top: 24px;
+}
+
+.about-section h3 {
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.about-section p {
+  color: var(--text-secondary);
+  line-height: 1.7;
+  margin-bottom: 32px;
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.benefit-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px;
+  background: var(--card);
+  border-radius: var(--radius);
+  font-size: 14px;
+}
+
+.benefit-item svg {
+  color: var(--success);
+}
+
+/* Sidebar */
+.sidebar-card {
+  background: var(--card);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  position: sticky;
+  top: 100px;
+}
+
+.sidebar-card h3 {
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.sidebar-card > p {
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.sidebar-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.sidebar-stat {
+  text-align: center;
+  padding: 16px;
+  background: var(--surface);
+  border-radius: var(--radius);
+}
+
+.stat-value {
+  display: block;
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--secondary);
+  margin-bottom: 4px;
+}
+
+.stat-label {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+/* Application Modal */
+.application-summary {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
+  background: var(--surface);
+  border-radius: var(--radius);
+  margin-bottom: 24px;
+}
+
+.application-summary img {
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+}
+
+.application-summary h4 {
+  font-size: 16px;
+  margin-bottom: 2px;
+}
+
+.application-summary p {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.resume-attachment {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  background: var(--surface);
+  border-radius: var(--radius);
+  color: var(--secondary);
+}
+
+@media (max-width: 1024px) {
+  .booth-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar-card {
+    position: static;
+  }
+}
+
+@media (max-width: 768px) {
+  .booth-header-content {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .booth-logo-lg {
+    width: 64px;
+    height: 64px;
+  }
+
+  .booth-logo-lg img {
+    width: 44px;
+    height: 44px;
+  }
+
+  .booth-header-info h1 {
+    font-size: 24px;
+  }
+
+  .benefits-grid {
+    grid-template-columns: 1fr;
+  }
+}

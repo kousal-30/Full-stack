@@ -1,0 +1,225 @@
+.fair-detail {
+  padding-top: 72px;
+}
+
+.fair-hero {
+  position: relative;
+  min-height: 450px;
+  background-size: cover;
+  background-position: center;
+}
+
+.fair-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, var(--background) 0%, rgba(15, 20, 25, 0.8) 50%, rgba(15, 20, 25, 0.6) 100%);
+  display: flex;
+  align-items: flex-end;
+  padding-bottom: 60px;
+}
+
+.fair-hero .container {
+  width: 100%;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-secondary);
+  margin-bottom: 32px;
+  transition: color 0.2s ease;
+}
+
+.back-link:hover {
+  color: var(--secondary);
+}
+
+.fair-hero-content {
+  max-width: 700px;
+}
+
+.fair-hero-content h1 {
+  font-size: 40px;
+  margin: 16px 0;
+}
+
+.fair-hero-content > p {
+  color: var(--text-secondary);
+  font-size: 17px;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.fair-hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-bottom: 28px;
+}
+
+.fair-hero-meta .meta-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-secondary);
+}
+
+.fair-hero-meta .meta-item svg {
+  color: var(--secondary);
+}
+
+.registered-notice {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 20px;
+  background: rgba(34, 197, 94, 0.15);
+  border: 1px solid rgba(34, 197, 94, 0.3);
+  border-radius: var(--radius);
+  color: var(--success);
+  font-weight: 500;
+}
+
+.fair-body {
+  padding: 40px 0 80px;
+}
+
+.fair-body .tabs {
+  margin-bottom: 32px;
+}
+
+.fair-body .tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Booths Grid */
+.booths-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.booth-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+  background: var(--card);
+  border-radius: var(--radius-lg);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  animation: fadeIn 0.4s ease forwards;
+  opacity: 0;
+}
+
+.booth-card:hover {
+  background: var(--surface);
+  transform: translateX(8px);
+}
+
+.booth-logo {
+  width: 60px;
+  height: 60px;
+  background: var(--surface);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.booth-logo img {
+  width: 40px;
+  height: 40px;
+}
+
+.booth-info {
+  flex: 1;
+}
+
+.booth-info h3 {
+  font-size: 17px;
+  margin-bottom: 4px;
+}
+
+.booth-industry {
+  font-size: 13px;
+  color: var(--secondary);
+  margin-bottom: 4px;
+}
+
+.booth-positions {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.booth-action {
+  color: var(--text-secondary);
+}
+
+/* Schedule */
+.schedule-list {
+  max-width: 800px;
+}
+
+.schedule-item {
+  display: flex;
+  gap: 24px;
+  padding: 20px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.schedule-item:last-child {
+  border-bottom: none;
+}
+
+.schedule-time {
+  min-width: 100px;
+  font-weight: 600;
+  color: var(--secondary);
+}
+
+.schedule-content h4 {
+  font-size: 17px;
+  margin-bottom: 4px;
+}
+
+.schedule-content p {
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.not-found {
+  padding: 150px 24px;
+  text-align: center;
+}
+
+.not-found h2 {
+  margin-bottom: 20px;
+}
+
+@media (max-width: 768px) {
+  .fair-hero-content h1 {
+    font-size: 28px;
+  }
+
+  .fair-hero-meta {
+    gap: 16px;
+  }
+
+  .booths-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .schedule-item {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .schedule-time {
+    font-size: 14px;
+  }
+}
